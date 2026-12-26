@@ -1,0 +1,16 @@
+[
+  {
+    "id": "j1",
+    "title": "Data Analyst Intern",
+    "company": "Brightlane Retail",
+    "location": "Remote",
+    "stipend": 12000
+  },
+  {
+    "id": "j2",
+    "title": "Frontend Developer Intern",
+    "company": "Kite Learning",
+    "location": "Pune",
+    "stipend": 15000
+  }
+]
